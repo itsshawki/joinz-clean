@@ -1,7 +1,7 @@
 import React from 'react';
 
 export default function WhatsAppButton() {
-  const phoneNumber = "201020366187";
+  const phoneNumber = "201070406030";
   const whatsappUrl = `https://wa.me/${phoneNumber}`;
 
   return (
